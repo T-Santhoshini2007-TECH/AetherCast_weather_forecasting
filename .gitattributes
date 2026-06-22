@@ -1,0 +1,4 @@
+# Tell GitHub Linguist these HTML files are generated output,
+# not hand-written source — keeps repo language stats showing Python.
+*.html linguist-generated=true
+sample_dashboard.html linguist-generated=true
